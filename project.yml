@@ -1,0 +1,22 @@
+name: MOLLYrics
+options:
+  bundleIdPrefix: com.mollyrics
+  deploymentTarget:
+    macOS: "13.0"
+  xcodeVersion: "15"
+
+targets:
+  MOLLYrics:
+    type: application
+    platform: macOS
+    deploymentTarget: "13.0"
+    sources:
+      - MOLLYrics
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.mollyrics
+        INFOPLIST_FILE: MOLLYrics/Info.plist
+        SWIFT_VERSION: 5.9
+        CODE_SIGN_STYLE: Automatic
+        MACOSX_DEPLOYMENT_TARGET: "13.0"
+        SWIFT_STRICT_CONCURRENCY: minimal

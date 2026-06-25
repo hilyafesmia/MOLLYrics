@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode user data (personal settings, breakpoints, window layout)
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+
+# Xcode build artifacts
+DerivedData/
+build/
+*.o
+*.d
+
+# Swift Package Manager (not used here, but good to have)
+.build/
+.swiftpm/
+
+# Vim / editor swap files
+*.swp
+*.swo
